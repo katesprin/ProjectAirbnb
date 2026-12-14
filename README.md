@@ -12,7 +12,7 @@ What drives the price of an Airbnb stay in South Florida? This project cleans th
 
 📓 **[Analysis notebook](notebooks/airbnb_broward_analysis.ipynb)** · 🌐 **[Notebook with all outputs (HTML)](reports/airbnb_broward_analysis.html)**
 
-> See also: [DataPrep](https://github.com/katesprin/DataPrep), a Python follow-up on the same dataset with feature engineering, tuned XGBoost and SHAP explanations.
+> See also: [DataPrep](https://github.com/katesprin/DataPrep), a Python follow-up on a newer snapshot (September 2026) that adds listing size from the detailed file, leak-free preprocessing, cross-validated XGBoost (test R² 0.80 on log price) and SHAP explanations.
 
 ---
 
